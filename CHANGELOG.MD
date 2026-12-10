@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.5.8
+- Fixed a crash at start on video cards that DXVK does not support. The game now tries DXVK before using it and falls back from DXVK 3 to DXVK 2 to the system Direct3D; the log says which one it chose and why. On a card DXVK accepts, the check runs once and again only after a video driver or DXVK update.
+
 ## 1.1.5.7
 - The game can now run on DXVK, Direct3D 9 over Vulkan (`[Graphics] iRenderBackend`: 0 = whatever Windows loads, including a ReShade or ENB `d3d9.dll` in the game folder; 1 = automatic, the default for new installs: DXVK 3 or DXVK 2 by what the video driver supports, otherwise the system Direct3D, and it leaves a `d3d9.dll` in the game folder alone; 2 = DXVK 2; 3 = DXVK 3). The DXVK files go in `WSE2\dxvk3` and `WSE2\dxvk2`. Under Wine and Proton the game already runs on DXVK and is recognised as such.
 - Under DXVK the depth effects take the frame's own depth with MSAA on too, instead of drawing the scene a second time.
