@@ -160,7 +160,7 @@ ui_ssao_tooltip|Darkens corners and creases where light does not reach\n\nPerfor
 ui_god_rays|God Rays
 ui_god_rays_tooltip|Shafts of light in the air where something stands in front of the sun\n\nPerformance Cost: <c=0xFFAA00>Medium</c>
 ui_frame_depth|Depth From Frame
-ui_frame_depth_tooltip|Takes the depth for the effects from the frame itself\ninstead of drawing the scene a second time, so moving objects\nget correct shading in every module\nNeeds depth effects and no MSAA\n\n<c=0x00FF00>Improves performance</c>
+ui_frame_depth_tooltip|Takes the depth for the effects from the frame itself\ninstead of drawing the scene a second time, so moving objects\nget correct shading in every module\nNeeds depth effects, and no MSAA unless DXVK is in use\n\n<c=0x00FF00>Improves performance</c>
 ui_shader_blood|Blood Decals
 ui_shader_blood_tooltip|Adds a shaped splash where the blow landed, which stays in place\nas the body moves, on top of the stains in the vertex colours\n\nPerformance Cost: <c=0x00FF00>Low</c>
 ui_shader_blood_unavailable|Needs the WSE2 shaders for shader model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Needs the WSE2 shaders for shader model 3.
 ui_water_foam|Shore Foam
 ui_water_foam_tooltip|Surf along the line where the water meets the shore\n\nPerformance Cost: <c=0x00FF00>Low</c>
 ui_water_foam_unavailable|Needs the WSE2 shaders for shader model 3.
+ui_water_waves|Water Waves
+ui_water_waves_tooltip|Travelling waves on deep, open water\n\nPerformance Cost: <c=0x00FF00>Low</c>
+ui_water_waves_unavailable|Needs the WSE2 shaders for this module.
+ui_borderless_fullscreen|Borderless Fullscreen
+ui_borderless_fullscreen_tooltip|Full screen as a borderless window the size of the monitor\nAlt+Tab and a second monitor work without the screen going black\nThe screen resolution setting is not used: the monitor's own applies
+ui_frame_rate_independent_camera_wse2|Frame Rate Independent Camera
+ui_frame_rate_independent_camera_wse2_tooltip|Camera speed and smoothing stay the same at every frame rate\nOff: as in the original game, where above 60 FPS the camera\ngrows more sensitive and less smoothed

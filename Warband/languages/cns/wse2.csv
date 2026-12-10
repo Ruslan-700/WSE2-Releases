@@ -161,7 +161,7 @@ ui_ssao_tooltip|使 光 线 难 以 到 达 的 角 落 和 缝 隙 变 暗\n\n�
 ui_god_rays|体 积 光 
 ui_god_rays_tooltip|太 阳 被 遮 挡 时 在 空 气 中 投 下 光 束\n\n性 能 消 耗 ：<c=0xFFAA00>中</c>
 ui_frame_depth|从 画 面 获 取 深 度 
-ui_frame_depth_tooltip|直 接 从 画 面 获 取 特 效 所 需 的 深 度 ， 而 不 是 再 绘 制 一 遍 场 景 ，\n因 此 任 何 模 组 中 的 运 动 物 体 都 能 得 到 正 确 的 着 色\n需 要 开 启 深 度 特 效 并 关 闭 MSAA\n\n<c=0x00FF00>提 升 性 能</c>
+ui_frame_depth_tooltip|直 接 从 画 面 获 取 特 效 所 需 的 深 度 ， 而 不 是 再 绘 制 一 遍 场 景 ，\n因 此 任 何 模 组 中 的 运 动 物 体 都 能 得 到 正 确 的 着 色\n需 要 开 启 深 度 特 效 ， 未 使 用 DXVK 时 还 需 关 闭 MSAA\n\n<c=0x00FF00>提 升 性 能</c>
 ui_shader_blood|血 迹 贴 花 
 ui_shader_blood_tooltip|在 挨 打 的 位 置 添 加 带 形 状 的 血 花 ， 并 随 身 体 移 动 而 留 在 原 处 ，\n叠 加 在 顶 点 颜 色 中 的 血 迹 之 上\n\n性 能 消 耗 ：<c=0x00FF00>低</c>
 ui_shader_blood_unavailable|需 要 使 用 WSE2 着 色 器 模 型 3 。 
@@ -197,3 +197,10 @@ ui_options|选 项
 ui_save|保 存 
 ui_cancel|取 消 
 ui_exit|退 出 
+ui_water_waves|水 面 波 浪 
+ui_water_waves_tooltip|深 水 开 阔 处 的 行 进 波 浪\n\n性 能 消 耗 ：<c=0x00FF00>低</c>
+ui_water_waves_unavailable|需 要 适 用 于 此 模 组 的 WSE2 着 色 器 。 
+ui_borderless_fullscreen|无 边 框 全 屏
+ui_borderless_fullscreen_tooltip|以 显 示 器 大 小 的 无 边 框 窗 口 全 屏 显 示\nAlt+Tab 和 第 二 显 示 器 不 会 黑 屏\n不 使 用 所 选 分 辨 率 ， 使 用 显 示 器 的 分 辨 率
+ui_frame_rate_independent_camera_wse2|帧 率 无 关 镜 头
+ui_frame_rate_independent_camera_wse2_tooltip|镜 头 速 度 和 平 滑 在 任 何 帧 率 下 都 相 同\n关 闭 ： 与 原 版 游 戏 相 同 ， 帧 率 高 于 60 时 镜 头\n更 灵 敏 ， 平 滑 更 少

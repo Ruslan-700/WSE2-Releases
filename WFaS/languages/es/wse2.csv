@@ -160,7 +160,7 @@ ui_ssao_tooltip|Oscurece esquinas y pliegues donde no llega la luz\n\nCoste de r
 ui_god_rays|Rayos de sol
 ui_god_rays_tooltip|Haces de luz en el aire donde algo se interpone ante el sol\n\nCoste de rendimiento: <c=0xFFAA00>Medio</c>
 ui_frame_depth|Profundidad del fotograma
-ui_frame_depth_tooltip|Toma la profundidad de los efectos del propio fotograma\nen vez de dibujar la escena una segunda vez, así los objetos\nen movimiento se sombrean bien en cualquier módulo\nRequiere efectos de profundidad y sin MSAA\n\n<c=0x00FF00>Mejora el rendimiento</c>
+ui_frame_depth_tooltip|Toma la profundidad de los efectos del propio fotograma\nen vez de dibujar la escena una segunda vez, así los objetos\nen movimiento se sombrean bien en cualquier módulo\nRequiere efectos de profundidad y, sin DXVK, sin MSAA\n\n<c=0x00FF00>Mejora el rendimiento</c>
 ui_shader_blood|Calcomanías de sangre
 ui_shader_blood_tooltip|Añade una salpicadura con forma propia donde cayó el golpe,\nque permanece en su sitio mientras el cuerpo se mueve,\nademás de las manchas en los colores de los vértices\n\nCoste de rendimiento: <c=0x00FF00>Bajo</c>
 ui_shader_blood_unavailable|Requiere los shaders de WSE2 para shader model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Requiere los shaders de WSE2 para shader model 3.
 ui_water_foam|Espuma en la orilla
 ui_water_foam_tooltip|Rompiente a lo largo de la línea donde el agua se encuentra con la orilla\n\nCoste de rendimiento: <c=0x00FF00>Bajo</c>
 ui_water_foam_unavailable|Requiere los shaders de WSE2 para shader model 3.
+ui_water_waves|Olas en el agua
+ui_water_waves_tooltip|Olas que avanzan sobre aguas profundas y abiertas\n\nCoste de rendimiento: <c=0x00FF00>Bajo</c>
+ui_water_waves_unavailable|Requiere los shaders de WSE2 para este módulo.
+ui_borderless_fullscreen|Pantalla completa sin bordes
+ui_borderless_fullscreen_tooltip|Pantalla completa como ventana sin bordes del tamaño del monitor\nAlt+Tab y un segundo monitor funcionan sin pantalla negra\nNo se usa la resolución elegida: se aplica la del monitor
+ui_frame_rate_independent_camera_wse2|Cámara independiente de los FPS
+ui_frame_rate_independent_camera_wse2_tooltip|La velocidad y el suavizado de la cámara son iguales a cualquier tasa de fotogramas\nDesactivado: como en el juego original, donde por encima de 60 FPS la cámara\nse vuelve más sensible y menos suavizada

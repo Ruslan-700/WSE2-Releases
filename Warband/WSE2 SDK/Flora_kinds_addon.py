@@ -1,4 +1,4 @@
-#Add to module_flora_kinds.py, next to the fkf_ flags (requires WSE2)
+#Add to Flora_kinds.py, next to the fkf_ flags (requires WSE2)
 
 #Tags a flora kind with a terrain region variant (1-127), e.g. fkf_tree|fkf_plain|fkf_plain_forest|fkf_variant(1)|density(4)
 #A scene with region variant N (the map face under the party in random battles, see scene_set_region_variant otherwise)

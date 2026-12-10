@@ -160,7 +160,7 @@ ui_ssao_tooltip|Işığın ulaşmadığı köşeleri ve girintileri karartır\n\
 ui_god_rays|Güneş ışınları
 ui_god_rays_tooltip|Güneşin önünde bir şey durduğunda havada beliren ışık huzmeleri\n\nPerformans Maliyeti: <c=0xFFAA00>Orta</c>
 ui_frame_depth|Kareden Derinlik
-ui_frame_depth_tooltip|Efektler için derinliği karenin kendisinden alır,\nsahneyi ikinci kez çizmez; böylece hareketli nesneler\nher modülde doğru gölgelenir\nDerinlik efektleri gerekir, MSAA kapalı olmalı\n\n<c=0x00FF00>Performansı artırır</c>
+ui_frame_depth_tooltip|Efektler için derinliği karenin kendisinden alır,\nsahneyi ikinci kez çizmez; böylece hareketli nesneler\nher modülde doğru gölgelenir\nDerinlik efektleri gerekir, DXVK yoksa MSAA kapalı olmalı\n\n<c=0x00FF00>Performansı artırır</c>
 ui_shader_blood|Kan Çıkartmaları
 ui_shader_blood_tooltip|Darbenin indiği yere kendi biçimi olan bir sıçrama ekler,\nbeden hareket ederken yerinde kalır;\nköşe renklerindeki lekelere ek olarak\n\nPerformans Maliyeti: <c=0x00FF00>Düşük</c>
 ui_shader_blood_unavailable|WSE2’nin shader model 3 gölgelendiricileri gerekir.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|WSE2’nin shader model 3 gölgelendiricileri gereki
 ui_water_foam|Kıyı köpüğü
 ui_water_foam_tooltip|Suyun kıyıyla buluştuğu çizgi boyunca dalga köpüğü\n\nPerformans Maliyeti: <c=0x00FF00>Düşük</c>
 ui_water_foam_unavailable|WSE2’nin shader model 3 gölgelendiricileri gerekir.
+ui_water_waves|Su dalgaları
+ui_water_waves_tooltip|Derin ve açık suda ilerleyen dalgalar\n\nPerformans Maliyeti: <c=0x00FF00>Düşük</c>
+ui_water_waves_unavailable|Bu mod için WSE2 gölgelendiricileri gerekir.
+ui_borderless_fullscreen|Kenarlıksız tam ekran
+ui_borderless_fullscreen_tooltip|Monitör boyutunda kenarlıksız pencere olarak tam ekran\nAlt+Tab ve ikinci monitör siyah ekran olmadan çalışır\nSeçilen çözünürlük kullanılmaz: monitörün çözünürlüğü geçerlidir
+ui_frame_rate_independent_camera_wse2|Kare hızından bağımsız kamera
+ui_frame_rate_independent_camera_wse2_tooltip|Kamera hızı ve yumuşatması her kare hızında aynı kalır\nKapalı: orijinal oyundaki gibi, 60 FPS üzerinde kamera\ndaha hassas olur ve daha az yumuşatılır

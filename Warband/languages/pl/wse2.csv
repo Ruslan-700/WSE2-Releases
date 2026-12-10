@@ -160,7 +160,7 @@ ui_ssao_tooltip|Przyciemnia narożniki i szczeliny, do których nie dociera świ
 ui_god_rays|Promienie słoneczne
 ui_god_rays_tooltip|Smugi światła w powietrzu tam, gdzie coś zasłania słońce\n\nKoszt wydajności: <c=0xFFAA00>Średni</c>
 ui_frame_depth|Głębia z klatki
-ui_frame_depth_tooltip|Pobiera głębię dla efektów z samej klatki\nzamiast rysować scenę drugi raz, dzięki czemu ruchome obiekty\nsą poprawnie cieniowane w każdym module\nWymaga efektów głębi i wyłączonego MSAA\n\n<c=0x00FF00>Poprawia wydajność</c>
+ui_frame_depth_tooltip|Pobiera głębię dla efektów z samej klatki\nzamiast rysować scenę drugi raz, dzięki czemu ruchome obiekty\nsą poprawnie cieniowane w każdym module\nWymaga efektów głębi, a bez DXVK także wyłączonego MSAA\n\n<c=0x00FF00>Poprawia wydajność</c>
 ui_shader_blood|Kalkomanie krwi
 ui_shader_blood_tooltip|Dodaje rozprysk o własnym kształcie tam, gdzie padł cios,\nktóry pozostaje na miejscu, gdy ciało się porusza,\noprócz plam w kolorach wierzchołków\n\nKoszt wydajności: <c=0x00FF00>Niski</c>
 ui_shader_blood_unavailable|Wymaga shaderów WSE2 dla shader model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Wymaga shaderów WSE2 dla shader model 3.
 ui_water_foam|Piana przy brzegu
 ui_water_foam_tooltip|Przybój wzdłuż linii, w której woda styka się z brzegiem\n\nKoszt wydajności: <c=0x00FF00>Niski</c>
 ui_water_foam_unavailable|Wymaga shaderów WSE2 dla shader model 3.
+ui_water_waves|Fale na wodzie
+ui_water_waves_tooltip|Biegnące fale na głębokiej, otwartej wodzie\n\nKoszt wydajności: <c=0x00FF00>Niski</c>
+ui_water_waves_unavailable|Wymaga shaderów WSE2 dla tego modułu.
+ui_borderless_fullscreen|Pełny ekran bez ramki
+ui_borderless_fullscreen_tooltip|Pełny ekran jako okno bez ramki w rozmiarze monitora\nAlt+Tab i drugi monitor działają bez czarnego ekranu\nWybrana rozdzielczość nie jest używana: obowiązuje ta monitora
+ui_frame_rate_independent_camera_wse2|Kamera niezależna od liczby klatek
+ui_frame_rate_independent_camera_wse2_tooltip|Prędkość i wygładzanie kamery są takie same przy każdej liczbie klatek\nWyłączone: jak w oryginalnej grze, gdzie powyżej 60 FPS kamera\nstaje się czulsza i mniej wygładzona

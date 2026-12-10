@@ -160,7 +160,7 @@ ui_ssao_tooltip|Assombrit les coins et les creux où la lumière n'atteint pas\n
 ui_god_rays|Rayons crépusculaires
 ui_god_rays_tooltip|Des faisceaux de lumière dans l’air là où quelque chose masque le soleil\n\nCoût en performances : <c=0xFFAA00>Moyen</c>
 ui_frame_depth|Profondeur de l’image
-ui_frame_depth_tooltip|Prend la profondeur des effets dans l’image elle-même\nau lieu de dessiner la scène une seconde fois : les objets\nen mouvement sont bien ombrés dans tous les modules\nNécessite les effets de profondeur et pas de MSAA\n\n<c=0x00FF00>Améliore les performances</c>
+ui_frame_depth_tooltip|Prend la profondeur des effets dans l’image elle-même\nau lieu de dessiner la scène une seconde fois : les objets\nen mouvement sont bien ombrés dans tous les modules\nNécessite les effets de profondeur, et sans DXVK pas de MSAA\n\n<c=0x00FF00>Améliore les performances</c>
 ui_shader_blood|Décalques de sang
 ui_shader_blood_tooltip|Ajoute une éclaboussure qui a une forme là où le coup a porté,\nelle reste en place pendant que le corps bouge,\nen plus des taches dans les couleurs des sommets\n\nCoût en performances : <c=0x00FF00>Faible</c>
 ui_shader_blood_unavailable|Nécessite les shaders WSE2 en shader model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Nécessite les shaders WSE2 en shader model 3.
 ui_water_foam|Écume du rivage
 ui_water_foam_tooltip|Le ressac le long de la ligne où l’eau rencontre la rive\n\nCoût en performances : <c=0x00FF00>Faible</c>
 ui_water_foam_unavailable|Nécessite les shaders WSE2 en shader model 3.
+ui_water_waves|Vagues sur l’eau
+ui_water_waves_tooltip|Des vagues qui avancent sur l’eau profonde et libre\n\nCoût en performances : <c=0x00FF00>Faible</c>
+ui_water_waves_unavailable|Nécessite les shaders WSE2 pour ce module.
+ui_borderless_fullscreen|Plein écran sans bordure
+ui_borderless_fullscreen_tooltip|Plein écran sous forme de fenêtre sans bordure de la taille du moniteur\nAlt+Tab et un second moniteur fonctionnent sans écran noir\nLa résolution choisie n'est pas utilisée : celle du moniteur s'applique
+ui_frame_rate_independent_camera_wse2|Caméra indépendante des FPS
+ui_frame_rate_independent_camera_wse2_tooltip|La vitesse et le lissage de la caméra restent identiques à toute fréquence d'images\nDésactivé : comme dans le jeu original, où au-delà de 60 FPS la caméra\ndevient plus sensible et moins lissée

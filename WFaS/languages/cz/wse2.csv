@@ -160,7 +160,7 @@ ui_ssao_tooltip|Ztmavuje rohy a spáry, kam se světlo nedostane\n\nNáročnost 
 ui_god_rays|Sluneční paprsky
 ui_god_rays_tooltip|Paprsky světla ve vzduchu tam, kde slunce zakrývá překážka\n\nNáročnost na výkon: <c=0xFFAA00>Střední</c>
 ui_frame_depth|Hloubka ze snímku
-ui_frame_depth_tooltip|Bere hloubku pro efekty přímo ze snímku\nmísto druhého vykreslení scény, takže pohyblivé objekty\njsou správně stínované v každém modulu\nVyžaduje hloubkové efekty a vypnuté MSAA\n\n<c=0x00FF00>Zvyšuje výkon</c>
+ui_frame_depth_tooltip|Bere hloubku pro efekty přímo ze snímku\nmísto druhého vykreslení scény, takže pohyblivé objekty\njsou správně stínované v každém modulu\nVyžaduje hloubkové efekty, bez DXVK i vypnuté MSAA\n\n<c=0x00FF00>Zvyšuje výkon</c>
 ui_shader_blood|Decaly krve
 ui_shader_blood_tooltip|Přidá cákanec s vlastním tvarem tam, kam dopadla rána,\nkterý zůstane na místě i při pohybu těla,\nnavíc ke skvrnám v barvách vrcholů\n\nNáročnost na výkon: <c=0x00FF00>Nízká</c>
 ui_shader_blood_unavailable|Vyžaduje shadery WSE2 pro shader model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Vyžaduje shadery WSE2 pro shader model 3.
 ui_water_foam|Pěna u břehu
 ui_water_foam_tooltip|Příboj podél čáry, kde se voda setkává s břehem\n\nNáročnost na výkon: <c=0x00FF00>Nízká</c>
 ui_water_foam_unavailable|Vyžaduje shadery WSE2 pro shader model 3.
+ui_water_waves|Vlny na vodě
+ui_water_waves_tooltip|Běžící vlny na hluboké otevřené vodě\n\nNáročnost na výkon: <c=0x00FF00>Nízká</c>
+ui_water_waves_unavailable|Vyžaduje shadery WSE2 pro tento modul.
+ui_borderless_fullscreen|Celá obrazovka bez okraje
+ui_borderless_fullscreen_tooltip|Celá obrazovka jako okno bez okraje o velikosti monitoru\nAlt+Tab a druhý monitor fungují bez černé obrazovky\nZvolené rozlišení se nepoužije: platí rozlišení monitoru
+ui_frame_rate_independent_camera_wse2|Kamera nezávislá na snímkové frekvenci
+ui_frame_rate_independent_camera_wse2_tooltip|Rychlost a vyhlazení kamery jsou stejné při jakékoli snímkové frekvenci\nVypnuto: jako v původní hře, kde je kamera nad 60 FPS\ncitlivější a méně vyhlazená

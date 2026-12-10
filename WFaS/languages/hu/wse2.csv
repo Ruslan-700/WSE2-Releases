@@ -160,7 +160,7 @@ ui_ssao_tooltip|Elsötétíti a sarkokat és réseket, ahová nem jut el a fény
 ui_god_rays|Napsugárnyalábok
 ui_god_rays_tooltip|Fénynyalábok a levegőben ott, ahol valami eltakarja a napot\n\nTeljesítményköltség: <c=0xFFAA00>Közepes</c>
 ui_frame_depth|Mélység a képkockából
-ui_frame_depth_tooltip|A hatások mélységét magából a képkockából veszi\na jelenet második megrajzolása helyett, így a mozgó tárgyak\nminden modulban helyesen árnyékolódnak\nMélységhatások szükségesek, MSAA nélkül\n\n<c=0x00FF00>Javítja a teljesítményt</c>
+ui_frame_depth_tooltip|A hatások mélységét magából a képkockából veszi\na jelenet második megrajzolása helyett, így a mozgó tárgyak\nminden modulban helyesen árnyékolódnak\nMélységhatások szükségesek, DXVK nélkül az MSAA kikapcsolása is\n\n<c=0x00FF00>Javítja a teljesítményt</c>
 ui_shader_blood|Vérmatricák
 ui_shader_blood_tooltip|Saját alakú fröccsenést tesz oda, ahová az ütés ért,\namely a helyén marad, miközben a test mozog,\na csúcsok színébe festett foltok mellett\n\nTeljesítményköltség: <c=0x00FF00>Alacsony</c>
 ui_shader_blood_unavailable|A WSE2 3-as shader modell shaderei kellenek hozzá.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|A WSE2 3-as shader modell shaderei kellenek hozzá.
 ui_water_foam|Parti hab
 ui_water_foam_tooltip|Hullámtörés azon a vonalon, ahol a víz a parttal találkozik\n\nTeljesítményköltség: <c=0x00FF00>Alacsony</c>
 ui_water_foam_unavailable|A WSE2 3-as shader modell shaderei kellenek hozzá.
+ui_water_waves|Hullámok a vízen
+ui_water_waves_tooltip|Futó hullámok a mély, nyílt vízen\n\nTeljesítményköltség: <c=0x00FF00>Alacsony</c>
+ui_water_waves_unavailable|A WSE2 shaderei kellenek ehhez a modulhoz.
+ui_borderless_fullscreen|Keret nélküli teljes képernyő
+ui_borderless_fullscreen_tooltip|Teljes képernyő monitor méretű, keret nélküli ablakként\nAz Alt+Tab és a második monitor fekete képernyő nélkül működik\nA választott felbontás nem érvényes: a monitoré számít
+ui_frame_rate_independent_camera_wse2|Képkockasebességtől független kamera
+ui_frame_rate_independent_camera_wse2_tooltip|A kamera sebessége és simítása minden képkockasebességnél ugyanaz\nKikapcsolva: mint az eredeti játékban, ahol 60 FPS felett a kamera\nérzékenyebb és kevésbé simított

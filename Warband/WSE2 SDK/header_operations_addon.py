@@ -91,9 +91,11 @@ profiler_mark                          = 3043 #(profiler_mark, <string_1>), #Add
 conversation_screen_auto_update_choice = 3044 #(conversation_screen_auto_update_choice), #Auto update single conversation choice without mouse click. Useful if you need to get text from external scripts. (requires WSE2)
 show_hud                               = 3045 #(show_hud, <value>), #Enables or disables hud
 
-game_key_get_key  = 3100 #(game_key_get_key, <destination>, <game_key_no>), #Stores the key mapped to <game_key_no> into <destination>
-key_released      = 3101 #(key_released, <key>, [<bypass_console_check>]), #Fails if <key> wasn't released in the current frame
-game_key_released = 3102 #(game_key_released, <game_key_no>, [<bypass_console_check>]), #Fails if <game_key_no> wasn't released in the current frame
+game_key_get_key      = 3100 #(game_key_get_key, <destination>, <game_key_no>), #Stores the key mapped to <game_key_no> into <destination>
+key_released          = 3101 #(key_released, <key>, [<bypass_console_check>]), #Fails if <key> wasn't released in the current frame
+game_key_released     = 3102 #(game_key_released, <game_key_no>, [<bypass_console_check>]), #Fails if <game_key_no> wasn't released in the current frame
+game_key_set_disabled = 3103 #(game_key_set_disabled, <game_key_no>, <value>), #Non-zero <value> stops the game from acting on <game_key_no> in missions, so its key can be given to the module's own control; 0 gives it back. Only the mission view is affected: the map, menus and windows opened over the mission still use the key. The operations game_key_is_down, game_key_clicked and game_key_released still report it. Every mission starts with all keys enabled (requires WSE2)
+game_key_is_disabled  = 3104 #(game_key_is_disabled, <game_key_no>), #Fails if <game_key_no> is not disabled with game_key_set_disabled (requires WSE2)
 
 dict_create                = 3200 #(dict_create, <destination>), #Creates an empty dictionary object and stores it into <destination>
 dict_free                  = 3201 #(dict_free, <dict>), #Frees the dictionary object <dict>. A dictionary can't be used after freeing it
@@ -180,6 +182,9 @@ agent_set_trigger_disabled                       = 3357 #(agent_set_trigger_disa
 agent_is_trigger_disabled                        = 3358 #(agent_is_trigger_disabled, <agent_no>, <trigger_id>), #Fails if <trigger_id> is enabled for <agent_no>. Supported triggers: ti_on_agent_turn, ti_on_agent_fill_collision_capsule (WSE2), ti_on_agent_fill_movement_capsule (WSE2), ti_on_agent_footstep_sound_played.
 agent_set_can_piercing                           = 3359 #(agent_set_can_piercing, <agent_no>, <value>, [<max_targets>]), #Enables or disables <agent_no>'s ranged projectiles (arrows, bolts, thrown weapons) to pierce through enemies instead of stopping on the first hit. Each agent is hit at most once per projectile. Shield blocks, friendly hits, scene geometry and mission objects still stop the projectile. Optional [<max_targets>] caps the number of distinct agents (including horses) that a single projectile can damage (0 = unlimited, default). Must be set on the server side in multiplayer. (requires WSE2)
 agent_has_piercing                               = 3360 #(agent_has_piercing, <agent_no>), #Fails if the <agent_no> has piercing projectiles disabled. (requires WSE2)
+agent_set_bone_rotation                          = 3361 #(agent_set_bone_rotation, <agent_no>, <bone_no>, <position_register>, [<blend_time_ms>]), #Rotates <agent_no>'s <bone_no> by the rotation of <position_register>, given in the agent's own frame (x - right, y - forward, z - up) and applied at the bone's origin; the bones below it follow. It adds to the engine's own turn of the bone, such as the bend for looking up and down. Setting it again replaces the previous rotation for that bone; a rotation of zero removes it. [<blend_time_ms>] blends from the current rotation (default 0 - at once). Hitboxes and the point missiles are shot from follow the bones. Local to the machine it is called on: in multiplayer call it on the server (hitboxes) and on every client (what players see). (requires WSE2)
+agent_clear_bone_rotations                       = 3362 #(agent_clear_bone_rotations, <agent_no>, [<blend_time_ms>]), #Removes every rotation set with agent_set_bone_rotation from <agent_no>, blending back over [<blend_time_ms>] (default 0 - at once). Local to the machine it is called on. (requires WSE2)
+agent_add_view_rotation                          = 3363 #(agent_add_view_rotation, <agent_no>, <pitch_fixed_point>, <yaw_fixed_point>, [<duration_ms>]), #Turns the view of the player controlling <agent_no> by <pitch_fixed_point> degrees (positive - up) and <yaw_fixed_point> degrees (positive - left), spread over [<duration_ms>] (default 0 - at once). Calls that overlap add up. Aim and look direction follow the view. In multiplayer call it on the server. A multiplayer client's own call does nothing, so a client's scripts cannot use it to aim. (requires WSE2)
 
 multiplayer_send_chat_message_to_player      = 3400 #(multiplayer_send_chat_message_to_player, <player_no>, <sender_player_no>, <text>, [<type>]), #Sends <text> to <player_no> as a (native compatible) chat message by <sender_player_no>. Works only on servers. [<type>]: 0 = chat, 1 = team chat
 multiplayer_send_composite_message_to_player = 3401 #(multiplayer_send_composite_message_to_player, <player_no>, <message_type>, <message_register>), #Sends <message_register> with <message_type> to <player_no> (requires, for WSE: network_compatible = 0 in wse_settings.ini, for WSE2: bBreakWarbandCompatibility=true in rgl_config.ini)
@@ -658,6 +663,7 @@ can_fail_operations += [
 	profiler_is_recording,
 	key_released,
 	game_key_released,
+	game_key_is_disabled,
 	dict_is_empty,
 	dict_has_key,
 	agent_has_multihit,

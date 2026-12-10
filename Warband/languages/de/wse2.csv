@@ -160,7 +160,7 @@ ui_ssao_tooltip|Verdunkelt Ecken und Fugen, in die kaum Licht fällt\n\nLeistung
 ui_god_rays|Sonnenstrahlen
 ui_god_rays_tooltip|Lichtstrahlen in der Luft, wo etwas die Sonne verdeckt\n\nLeistungskosten: <c=0xFFAA00>Mittel</c>
 ui_frame_depth|Tiefe aus dem Bild
-ui_frame_depth_tooltip|Nimmt die Tiefe für die Effekte aus dem Bild selbst,\nstatt die Szene ein zweites Mal zu zeichnen, sodass bewegte\nObjekte in jedem Modul richtig schattiert werden\nBenötigt Tiefeneffekte und kein MSAA\n\n<c=0x00FF00>Verbessert die Leistung</c>
+ui_frame_depth_tooltip|Nimmt die Tiefe für die Effekte aus dem Bild selbst,\nstatt die Szene ein zweites Mal zu zeichnen, sodass bewegte\nObjekte in jedem Modul richtig schattiert werden\nBenötigt Tiefeneffekte, ohne DXVK auch kein MSAA\n\n<c=0x00FF00>Verbessert die Leistung</c>
 ui_shader_blood|Blut-Decals
 ui_shader_blood_tooltip|Fügt dort, wo der Schlag traf, einen geformten Spritzer hinzu,\nder beim Bewegen des Körpers an seiner Stelle bleibt,\nzusätzlich zu den Flecken in den Eckpunktfarben\n\nLeistungskosten: <c=0x00FF00>Gering</c>
 ui_shader_blood_unavailable|Erfordert die WSE2-Shader für Shader Model 3.
@@ -170,3 +170,10 @@ ui_soft_shadows_unavailable|Erfordert die WSE2-Shader für Shader Model 3.
 ui_water_foam|Uferschaum
 ui_water_foam_tooltip|Brandung entlang der Linie, an der das Wasser auf das Ufer trifft\n\nLeistungskosten: <c=0x00FF00>Gering</c>
 ui_water_foam_unavailable|Erfordert die WSE2-Shader für Shader Model 3.
+ui_water_waves|Wellengang
+ui_water_waves_tooltip|Laufende Wellen auf tiefem, offenem Wasser\n\nLeistungskosten: <c=0x00FF00>Gering</c>
+ui_water_waves_unavailable|Erfordert die WSE2-Shader für dieses Modul.
+ui_borderless_fullscreen|Randloses Vollbild
+ui_borderless_fullscreen_tooltip|Vollbild als randloses Fenster in Monitorgröße\nAlt+Tab und ein zweiter Monitor funktionieren ohne schwarzen Bildschirm\nDie gewählte Auflösung wird nicht verwendet, es gilt die des Monitors
+ui_frame_rate_independent_camera_wse2|Bildratenunabhängige Kamera
+ui_frame_rate_independent_camera_wse2_tooltip|Kamerageschwindigkeit und Glättung bleiben bei jeder Bildrate gleich\nAus: wie im Originalspiel, wo die Kamera über 60 FPS\nempfindlicher und weniger geglättet wird

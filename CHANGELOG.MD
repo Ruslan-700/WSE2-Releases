@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.1.5.7
+- The game can now run on DXVK, Direct3D 9 over Vulkan (`[Graphics] iRenderBackend`: 0 = whatever Windows loads, including a ReShade or ENB `d3d9.dll` in the game folder; 1 = automatic, the default for new installs: DXVK 3 or DXVK 2 by what the video driver supports, otherwise the system Direct3D, and it leaves a `d3d9.dll` in the game folder alone; 2 = DXVK 2; 3 = DXVK 3). The DXVK files go in `WSE2\dxvk3` and `WSE2\dxvk2`. Under Wine and Proton the game already runs on DXVK and is recognised as such.
+- Under DXVK the depth effects take the frame's own depth with MSAA on too, instead of drawing the scene a second time.
+- Added borderless fullscreen (`[Graphics] bBorderlessFullscreen`, also in the graphics options): Alt+Tab, a second monitor and overlays work without the screen going black, with the same input latency as exclusive full screen. It follows the vsync setting. `bFlipPresent` gives an ordinary window the same flip presentation.
+- Added Input > Frame Rate Independent Camera (`[Input] bFrameRateIndependentCamera`, on by default). Off, the camera turns and settles as in the original game, where it is more sensitive and less smoothed above 60 fps; the attack and block direction input stays frame-rate independent either way.
+- Added a Water Waves check box to the graphics options (`bWaterWaves`).
+- The conversation camera frames the speaker's head where it really is (seated, mounted, or a skin with its own skeleton), and bots aim at the head as it is, so lower at a crouching or seated target (`[BattleAi] bLookAtHead`, on by default; off is vanilla).
+- Weapon modifiers (balanced, masterwork, heavy, bent, strong...) now change the weapon's ready, swing and block speed, as in vanilla. A server now starts a melee attack as soon as the stun has run out, as vanilla does.
+- Physics on the x64 (Bullet) build now follows Havok's, as the x86 build has it:
+  - Agent movement uses a port of Havok's character proxy: movement against walls, props, slopes and steps behaves as on x86 and on stock servers, agents no longer slide off the seat they were spawned on, and the controller costs half or less of what it did in big battles.
+  - Ragdolls: Havok's joints, contacts, friction and sleep rules. Folded and twisted corpses are much rarer, corpses roll and slide down slopes naturally, and they come to rest without the old 3 second freeze.
+  - Dynamic props (crates and the like) are pushed, fall, tip over and come to rest as on Havok, no longer tremble or get agents climbing them, and no longer fall into the ground.
+  - Ragdolls count toward `iMaxNumRagdolls` and the big-battle ragdoll rules until they are removed, as on x86; x64 used to stop counting them once they came to rest.
+  - Fixed physics steps of 30 ms and more in big battles: the physics thread pool now leaves the main and render threads a processor of their own (`[Threads] iNumPhysicsThreads` overrides it).
+- Less processor time per frame in big battles: the ally-in-line-of-fire check before every shot, the skeleton and skinning work, the gamepad polling, and the main thread's wait on the render thread all cost less.
+- New `bShowRenderStats` fields break the frame down further (scene submit, render thread lock, D3DX effect cost).
+- Added `agent_set_bone_rotation` and `agent_clear_bone_rotations` operations to turn an agent's bones on top of its animation, for example to lean; hitboxes and the point missiles are fired from follow the bones. A dead agent straightens out before falling into its ragdoll.
+- Added `agent_add_view_rotation` operation to turn a player's view, for weapon recoil or a flinch on a hit. In multiplayer only the server can call it; a client's own call does nothing, so it cannot be used to aim. The server's aim snap check leaves out the turns it ordered.
+- Added `game_key_set_disabled` and `game_key_is_disabled` operations: a module can stop the game from acting on a key in missions (the quests window on Q, the kick on E and so on) and give that key to its own control.
+- The dedicated server commands `set_hidden` and `get_hidden` now work: a hidden server tells the master server so, as in vanilla. `set_steam_port`, `get_steam_port`, `set_enable_valve_anti_cheat` and `get_enable_valve_anti_cheat` are accepted and do nothing, as in vanilla, so old server configs no longer fail on them.
+- Refuse lsqlite3's load_extension in the Lua sandbox.
+- The system info in the log reports GPU memory above 4 GB, real SMT, and Proton apart from Wine.
+- Fixed a crash in the sun flare's line-of-sight check, which stepped one cell past the scene grid when it started exactly on the grid's edge, as a sky cube probe on the border of a generated scene does.
+- Fixed a crash when placing grass of a flora kind whose mesh the module does not have; such grass is now skipped.
+- Fixed a crash on exit when a frame was still being drawn.
+- Fixed generated scenes losing props that ship without levels of detail.
+- Fixed the scene and the interface not being drawn for one frame when a big battle starts.
+- Fixed the camera not turning with the mouse while the mission is paused (Ctrl+F11), and turning sluggishly in slow motion.
+
 ## 1.1.5.6
 - Fixed a large frame rate loss in missions — it hit modules that ship their own shader effect, the shader model 2 build, and anyone playing with the sky ambient cube turned off.
 - Fixed shadows breaking into stairs on surfaces lying at a grazing angle to the sun, leaves above all.
