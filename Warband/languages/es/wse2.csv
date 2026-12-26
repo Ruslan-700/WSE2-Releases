@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Requiere los shaders de WSE2 para shader model 3.
 ui_water_foam|Espuma en la orilla
 ui_water_foam_tooltip|Rompiente a lo largo de la línea donde el agua se encuentra con la orilla\n\nCoste de rendimiento: <c=0x00FF00>Bajo</c>
 ui_water_foam_unavailable|Requiere los shaders de WSE2 para shader model 3.
+ui_scene_editor|Editor de escenas
 ui_water_waves|Olas en el agua
 ui_water_waves_tooltip|Olas que avanzan sobre aguas profundas y abiertas\n\nCoste de rendimiento: <c=0x00FF00>Bajo</c>
 ui_water_waves_unavailable|Requiere los shaders de WSE2 para este módulo.

@@ -13,3 +13,14 @@ https://github.com/Ruslan-700/WSE2-Releases
 
 Shaders
 https://github.com/Ruslan-700/WSE2_Shader_Patch
+
+Scene editor
+The main menu's Edit menu opens any scene of the module for editing, under a mission template
+that spawns nothing. Declare a mission template with the id wse2_scene_editor and the editor
+will use yours instead - which is how to run your own triggers while a scene is being edited.
+Give it no groups unless you mean troops to spawn into the editor, and remember its triggers
+run on a game with no campaign behind it. The log says which template the editor took.
+
+From Lua you do not need to declare one at all: the template exists before Lua starts, so
+addTrigger("wse2_scene_editor", ...) hangs your own trigger on whichever template the editor
+is using - ours or yours - with no module system rebuild.

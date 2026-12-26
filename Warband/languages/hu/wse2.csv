@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|A WSE2 3-as shader modell shaderei kellenek hozzá.
 ui_water_foam|Parti hab
 ui_water_foam_tooltip|Hullámtörés azon a vonalon, ahol a víz a parttal találkozik\n\nTeljesítményköltség: <c=0x00FF00>Alacsony</c>
 ui_water_foam_unavailable|A WSE2 3-as shader modell shaderei kellenek hozzá.
+ui_scene_editor|Jelenetszerkesztő
 ui_water_waves|Hullámok a vízen
 ui_water_waves_tooltip|Futó hullámok a mély, nyílt vízen\n\nTeljesítményköltség: <c=0x00FF00>Alacsony</c>
 ui_water_waves_unavailable|A WSE2 shaderei kellenek ehhez a modulhoz.

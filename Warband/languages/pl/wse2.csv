@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Wymaga shaderów WSE2 dla shader model 3.
 ui_water_foam|Piana przy brzegu
 ui_water_foam_tooltip|Przybój wzdłuż linii, w której woda styka się z brzegiem\n\nKoszt wydajności: <c=0x00FF00>Niski</c>
 ui_water_foam_unavailable|Wymaga shaderów WSE2 dla shader model 3.
+ui_scene_editor|Edytor scen
 ui_water_waves|Fale na wodzie
 ui_water_waves_tooltip|Biegnące fale na głębokiej, otwartej wodzie\n\nKoszt wydajności: <c=0x00FF00>Niski</c>
 ui_water_waves_unavailable|Wymaga shaderów WSE2 dla tego modułu.

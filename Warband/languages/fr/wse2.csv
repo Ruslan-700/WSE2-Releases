@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Nécessite les shaders WSE2 en shader model 3.
 ui_water_foam|Écume du rivage
 ui_water_foam_tooltip|Le ressac le long de la ligne où l’eau rencontre la rive\n\nCoût en performances : <c=0x00FF00>Faible</c>
 ui_water_foam_unavailable|Nécessite les shaders WSE2 en shader model 3.
+ui_scene_editor|Éditeur de scènes
 ui_water_waves|Vagues sur l’eau
 ui_water_waves_tooltip|Des vagues qui avancent sur l’eau profonde et libre\n\nCoût en performances : <c=0x00FF00>Faible</c>
 ui_water_waves_unavailable|Nécessite les shaders WSE2 pour ce module.

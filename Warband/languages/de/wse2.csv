@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Erfordert die WSE2-Shader für Shader Model 3.
 ui_water_foam|Uferschaum
 ui_water_foam_tooltip|Brandung entlang der Linie, an der das Wasser auf das Ufer trifft\n\nLeistungskosten: <c=0x00FF00>Gering</c>
 ui_water_foam_unavailable|Erfordert die WSE2-Shader für Shader Model 3.
+ui_scene_editor|Szenen-Editor
 ui_water_waves|Wellengang
 ui_water_waves_tooltip|Laufende Wellen auf tiefem, offenem Wasser\n\nLeistungskosten: <c=0x00FF00>Gering</c>
 ui_water_waves_unavailable|Erfordert die WSE2-Shader für dieses Modul.

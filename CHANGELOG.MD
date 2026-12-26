@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.1.5.9
+- Added a scene editor, the original game's edit mode rebuilt and extended (needs edit mode on). It opens on any scene of the module from the main menu (Edit > Scene editor, with a search and a choice of hour and skybox), or with Ctrl+E in a mission. Its panel lists every key under Help, and its settings are in `[SceneEditor]`.
+  - All of the original's modes: objects, ground texture, elevation and colour, the AI mesh, and weather.
+  - Undo and redo (Backspace, Shift+Backspace) for objects, the ground and the AI mesh.
+  - Copy, paste and duplicate, also from one scene to another; box selection; exact steps with the arrow keys and the mouse wheel; turning and scaling a selection as one piece; dropping objects to the ground; a search in both lists and a list of recently placed kinds.
+  - New AI mesh commands, Fill Hole and Break Selected, and keys for the existing ones.
+  - Save and Revert buttons. A save is checked before it replaces the scene file, and earlier versions are kept beside it (`iSceneBackups`).
+  - Several people can edit one scene together over the network: Host and Join in the scene list or on the Session board (TCP port `iSessionPort`, 7340 by default). Everyone needs the same module. The others' cameras and selections are shown in the scene, and the host's Save saves the scene for everyone.
+  - A module can run its own triggers in the editor, see `WSE2 SDK/README.txt`.
+- Text boxes throughout the game now have a caret, selection with the mouse and keyboard, copy, cut and paste in any language, and undo.
+- Higher frame rate and fewer stutters in big battles: characters and meshes are prepared on several threads (`bThreadedCharacterSubmit`, `bThreadedMeshSnapshot`), the render thread does less work per mesh, common script operations and trigger checks are faster, and graphics buffers no longer cause long frames when they fill up.
+- DXVK 2 is now version 2.6.2, which also runs on AMD Polaris and Vega cards (RX 400/500, Vega) that 2.7.1 refused.
+- Added `bKeepUnchangedEquipmentMeshes`: worn items that did not change keep their mesh, and the blood on it, when an agent drops, picks up or swaps another item. Off by default, because `ti_on_init_item` then runs for such an item only when its mesh is first created.
+- `send_message_to_url` and the advanced HTTP operations now support `https://` and a port in the address. HTTPS falls back to plain HTTP if the secure connection fails and no port is given. When a `send_message_to_url` request fails, `game_receive_url_response` gets "ERROR".
+- When another program loaded into the game (an overlay, a recorder, a Vulkan layer) causes a crash, the crash message now names it.
+- `core_physics_materials.brf` is no longer needed and is not shipped; a module's own copy is still loaded.
+- Launcher: updates download from the fastest available mirror and are verified with SHA-256.
+- Launcher: fixed missing options being written to the wrong section of `rgl_config.ini`, where the game ignored them, and the default config now leaves every setting to the game.
+- Fixed the camera's sensitivity changing and turns lurching when the frame rate is uneven, with Frame Rate Independent Camera on.
+- Fixed the picture being one frame late with MSAA on and out of step with the depth effects.
+- Fixed a blank character preview in the inventory under DXVK 3 on some NVIDIA cards.
+- Fixed a crash at start caused by a faulty Vulkan layer of another program; the game now uses the system Direct3D in that case.
+- Fixed a crash on the x64 build in scenes with degenerate collision triangles.
+- Fixed bots being pushed through AI limiters by a crowd on the x64 build.
+- Fixed a crash at start with modules that ship their own older copy of Lua Lanes.
+- Fixed a crash on `change_screen_quit` in the multiplayer campaign. Connecting to another server, a kick and a lost connection now work from any window, not only from the world map.
+- Fixed connecting to a server by host name, and scripted or command-line connects failing at random when the server did not answer the first request.
+- Fixed the hands of dead agents coming off their arms when the agent's scale is not 1.
+- Fixed mounted players being unable to leave the area at the scene border when facing it.
+- Fixed the frame rate counter turning dark above the frame rate limit.
+
 ## 1.1.5.8
 - Fixed a crash at start on video cards that DXVK does not support. The game now tries DXVK before using it and falls back from DXVK 3 to DXVK 2 to the system Direct3D; the log says which one it chose and why. On a card DXVK accepts, the check runs once and again only after a video driver or DXVK update.
 

@@ -197,6 +197,7 @@ ui_options|选 项
 ui_save|保 存 
 ui_cancel|取 消 
 ui_exit|退 出 
+ui_scene_editor|场景编辑器
 ui_water_waves|水 面 波 浪 
 ui_water_waves_tooltip|深 水 开 阔 处 的 行 进 波 浪\n\n性 能 消 耗 ：<c=0x00FF00>低</c>
 ui_water_waves_unavailable|需 要 适 用 于 此 模 组 的 WSE2 着 色 器 。 

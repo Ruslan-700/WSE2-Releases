@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Нужны шейдеры WSE2 для shader model 3
 ui_water_foam|Пена у берега
 ui_water_foam_tooltip|Прибойная пена вдоль линии, где вода встречается с берегом\n\nСтоимость производительности: <c=0x00FF00>Низкая</c>
 ui_water_foam_unavailable|Нужны шейдеры WSE2 для shader model 3.
+ui_scene_editor|Редактор сцен
 ui_water_waves|Волны на воде
 ui_water_waves_tooltip|Бегущие волны на глубокой открытой воде\n\nСтоимость производительности: <c=0x00FF00>Низкая</c>
 ui_water_waves_unavailable|Нужны шейдеры WSE2 для этого модуля.

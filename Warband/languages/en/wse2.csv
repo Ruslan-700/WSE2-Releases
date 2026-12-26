@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Needs the WSE2 shaders for shader model 3.
 ui_water_foam|Shore Foam
 ui_water_foam_tooltip|Surf along the line where the water meets the shore\n\nPerformance Cost: <c=0x00FF00>Low</c>
 ui_water_foam_unavailable|Needs the WSE2 shaders for shader model 3.
+ui_scene_editor|Scene editor
 ui_water_waves|Water Waves
 ui_water_waves_tooltip|Travelling waves on deep, open water\n\nPerformance Cost: <c=0x00FF00>Low</c>
 ui_water_waves_unavailable|Needs the WSE2 shaders for this module.

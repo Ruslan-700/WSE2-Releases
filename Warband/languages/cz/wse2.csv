@@ -170,6 +170,7 @@ ui_soft_shadows_unavailable|Vyžaduje shadery WSE2 pro shader model 3.
 ui_water_foam|Pěna u břehu
 ui_water_foam_tooltip|Příboj podél čáry, kde se voda setkává s břehem\n\nNáročnost na výkon: <c=0x00FF00>Nízká</c>
 ui_water_foam_unavailable|Vyžaduje shadery WSE2 pro shader model 3.
+ui_scene_editor|Editor scén
 ui_water_waves|Vlny na vodě
 ui_water_waves_tooltip|Běžící vlny na hluboké otevřené vodě\n\nNáročnost na výkon: <c=0x00FF00>Nízká</c>
 ui_water_waves_unavailable|Vyžaduje shadery WSE2 pro tento modul.
